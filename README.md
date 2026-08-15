@@ -7,12 +7,12 @@ A lightweight, rule-based phishing URL detection system built with Python to per
 ### 🌟 Features & Capabilities
 
 **PhishGuard** analyzes suspicious links through a comprehensive set of security rules, including:
-* ✅ **IP Address Detection:** Identifies URLs using raw IP addresses instead of domain names[span_0](start_span)[span_0](end_span).
-* ✅ **Obfuscation Analysis:** Detects hidden redirection symbols like `@` and internal `//`[span_1](start_span)[span_1](end_span).
-* ✅ **Keyword Scanning:** Flags high-risk keywords such as `login`, `verify`, `banking`, and `password`[span_2](start_span)[span_2](end_span).
-* ✅ **Port & TLD Inspection:** Checks for non-standard web ports and high-risk top-level domains[span_3](start_span)[span_3](end_span).
-* ✅ **Structure Metrics:** Evaluates deep subdomain chaining and excessive URL lengths[span_4](start_span)[span_4](end_span).
-* ✅ **Risk Score Engine:** Calculates a weighted risk percentage and categorizes links (`Safe` / `Suspicious` / `High Risk`)[span_5](start_span)[span_5](end_span).
+* ✅ **IP Address Detection:** Identifies URLs using raw IP addresses instead of domain names.
+* ✅ **Obfuscation Analysis:** Detects hidden redirection symbols like `@` and internal `//`.
+* ✅ **Keyword Scanning:** Flags high-risk keywords such as `login`, `verify`, `banking`, and `password`.
+* ✅ **Port & TLD Inspection:** Checks for non-standard web ports and high-risk top-level domains.
+* ✅ **Structure Metrics:** Evaluates deep subdomain chaining and excessive URL lengths.
+* ✅ **Risk Score Engine:** Calculates a weighted risk percentage and categorizes links (`Safe` / `Suspicious` / `High Risk`).
 
 ---
 
